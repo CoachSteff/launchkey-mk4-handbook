@@ -65,7 +65,7 @@ The keys send on MIDI channel 1 and the pads in Drum mode on channel 10. In Logi
 1. Create a software instrument track for the keys, such as a piano, and one for the drums.
 2. Select the piano track. In the **Track inspector** (press **I**, then open **Track** below **Region**), set **MIDI In Channel** to **1**.
 3. Select the drum track and set **MIDI In Channel** to **10**.
-4. Click the **R** button on both tracks, so that both turn red.
+4. Click the **R** button on both tracks, so that both turn red. Logic Pro does not save this with the project, so repeat it after you reopen.
 5. Hold **Shift** and press **pad 10** for Drum mode, then play.
 
 Set **MIDI In Channel** back to **All** when you want a track to respond to everything again. The [chord modes](../play/chords.md) use channel 3, so a track set to channel 1 ignores them.
@@ -95,6 +95,7 @@ The GarageBand column comes from [hardware tests](garageband.md#control-chart). 
 
 ## Related
 
+- [Start projects for Logic Pro](logic-pro-projects.md), with this already set up
 - [Logic Pro controls](../daw/logic-pro.md)
 - [GarageBand](garageband.md)
 - [Troubleshooting](troubleshooting.md)
