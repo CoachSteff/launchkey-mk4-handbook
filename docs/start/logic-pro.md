@@ -95,7 +95,7 @@ The GarageBand column comes from [hardware tests](garageband.md#control-chart). 
 
 ## Related
 
-- [Start projects for Logic Pro](logic-pro-projects.md), with this already set up
+- [Start projects](start-projects.md), with this already set up
 - [Logic Pro controls](../daw/logic-pro.md)
 - [GarageBand](garageband.md)
 - [Troubleshooting](troubleshooting.md)

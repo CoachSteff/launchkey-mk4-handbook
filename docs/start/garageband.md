@@ -77,7 +77,7 @@ Hold **Shift** and press **pad 9** (bottom left) for DAW mode. **Pad ▲ / ▼**
 
 **Drum mode** is on **Shift + pad 10**. The pads send their [default notes](../play/control-modes.md) on channel 10, but GarageBand plays them on the **selected track**: with a piano track selected, the pads play piano notes. Select a drum track to play drums. Keys and pads therefore cannot play two different tracks at once this way. [Logic Pro can](logic-pro.md#play-drums-on-the-pads-and-another-sound-on-the-keys).
 
-GarageBand does keep the channel of each note, so one instrument that listens to several channels can split them. With Apple's **DLSMusicDevice** (**Smart Controls > Plug-ins**, then **AU Instruments > Apple**) on the selected track, the keys play piano and the pads play drums. Its sounds are basic. If the pads are silent, check that they are in Drum mode and not in DAW mode, which is pad 9.
+GarageBand does keep the channel of each note, so one instrument that listens to several channels can split them. With Apple's **DLSMusicDevice** (**Smart Controls > Plug-ins**, then **AU Instruments > Apple**) on the selected track, the keys play piano and the pads play drums. Its sounds are basic. The start project [5 Just Play](start-projects.md#garageband) has this set up for six instruments. If the pads are silent, check that they are in Drum mode and not in DAW mode, which is pad 9.
 
 ### Faders
 
@@ -129,6 +129,7 @@ ls "/Library/Audio/Midi Device Scripts/Focusrite - Novation/"
 
 ## Related
 
+- [Start projects](start-projects.md), ready to play
 - [Set up Logic Pro](logic-pro.md), with a comparison of both apps
 - [Logic Pro controls](../daw/logic-pro.md). Do not assume that GarageBand supports everything on that page.
 - [Troubleshooting](troubleshooting.md)

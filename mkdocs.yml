@@ -57,7 +57,8 @@ nav:
       - Connect and update: start/setup.md
       - GarageBand: start/garageband.md
       - Logic Pro: start/logic-pro.md
-      - Logic Pro start projects: start/logic-pro-projects.md
+      - Start projects: start/start-projects.md
+      - Your first music: start/first-music.md
       - Troubleshooting: start/troubleshooting.md
   - Hardware:
       - Tour: hardware/overview.md
