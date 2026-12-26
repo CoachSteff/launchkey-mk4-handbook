@@ -1,4 +1,5 @@
-# Checks every pull request. Publishes main to GitHub Pages
+# Checks every push to main and every pull request.
+# Publishes main to GitHub Pages only while the repository is public
 # (set Settings > Pages > Source to "GitHub Actions" first).
 name: Documentation
 on:
@@ -18,11 +19,11 @@ jobs:
       - run: pip install -r requirements-docs.txt
       - run: zensical build --clean --strict
       - uses: actions/upload-pages-artifact@v5
-        if: github.event_name == 'push'
+        if: github.event_name == 'push' && !github.event.repository.private
         with:
           path: site
   deploy:
-    if: github.event_name == 'push'
+    if: github.event_name == 'push' && !github.event.repository.private
     needs: build
     permissions:
       pages: write
