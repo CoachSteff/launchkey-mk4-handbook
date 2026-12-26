@@ -2,6 +2,9 @@ site_name: Launchkey MK4 49 Handbook
 site_description: Unofficial, searchable handbook for the Novation Launchkey MK4 49, covering playing, DAW control and MIDI programming.
 docs_dir: docs
 
+copyright: >-
+  Text and diagrams by CoachSteff, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+  Not affiliated with Novation or Focusrite.
 theme:
   name: material
   font: false

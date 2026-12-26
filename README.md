@@ -46,6 +46,13 @@ Then open <http://localhost:8000>. The site is built with [Zensical](https://zen
 - Record contradictions and test results in the [errata](docs/reference/errata.md).
 - Run `.venv/bin/zensical build --strict` before you push. It catches broken links.
 
+## Licence
+
+- **Text and diagrams** (`docs/` and this README): [Creative Commons Attribution 4.0](LICENSE). You may share and adapt them, also commercially, if you credit CoachSteff, link to the licence and say what you changed.
+- **Scripts, workflow and configuration**: [MIT](LICENSE-CODE).
+
+Neither licence covers Novation's or Focusrite's trademarks, documents or software.
+
 ## Legal
 
 This project is not affiliated with or endorsed by Novation or Focusrite. Novation is a registered trademark and Launchkey a trademark of Focusrite Group PLC. The official PDFs are copyrighted by Focusrite Audio Engineering Limited, so git ignores them here.
