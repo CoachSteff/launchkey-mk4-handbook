@@ -20,7 +20,7 @@ Press **Settings** to open the menu, and press it again to leave. While it is op
 
 | Setting | Values | Default | What it does |
 |---|---|---|---|
-| Vel Curve (Keys) | Soft, Normal, Hard, Fixed | Normal | How the keys respond to touch |
+| Vel Curve (Keys) | Soft, Normal, Hard, Fixed | Normal | How the keys respond to touch. On the Launchkey MK4 49 we tested, the last option was called *Off* on the screen; a key then sent velocity 120, the Fixed Velocity value |
 | Vel Curve (Pads) | Soft, Normal, Hard, Fixed | Normal | How the pads respond to touch |
 | Fixed Velocity | 1–127 | 120 | Velocity used by the Fixed curve. The guide says it also sets the arp accent value ([but see errata](../reference/errata.md)) |
 | Pad Aftertouch | Off, Channel, Poly | Poly | Type of aftertouch the pads send |

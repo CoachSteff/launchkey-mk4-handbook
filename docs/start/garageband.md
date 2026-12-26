@@ -27,6 +27,8 @@ GarageBand for Mac uses the same script package as Logic Pro. The steps in Novat
 3. Run Novation's installer, **Novation Launchkey MK4 Logic Controller Scripts**.
 4. Connect the Launchkey, open GarageBand and accept the **Auto Assign** prompt if it appears.
 
+This also prepares Logic Pro. See [Use it with both](logic-pro.md#use-it-with-both-logic-pro-and-garageband).
+
 ### Check that GarageBand found it
 
 Open **GarageBand > Settings > Audio/MIDI**. **MIDI Controller** should read **Focusrite - Novation Launchkey MK4** followed by your model's size. If it does not, choose it from that menu.
@@ -70,8 +72,12 @@ Hold **Shift** and press **pad 9** (bottom left) for DAW mode. **Pad ▲ / ▼**
 
 > [!TIP]
 > Several tracks can be armed at once, and **Record** then records the same performance on all of them. If one take appears on many tracks, check the bottom row of page 1.
+>
+> Lights that keep blinking can have the same cause. In one test they stopped after the pads were set to Drum mode and the project, which had four armed tracks, was closed without saving and reopened. Closing without saving also discards new recordings.
 
-**Drum mode** is on **Shift + pad 10**. Its notes were not checked in GarageBand.
+**Drum mode** is on **Shift + pad 10**. The pads send their [default notes](../play/control-modes.md) on channel 10, but GarageBand plays them on the **selected track**: with a piano track selected, the pads play piano notes. Select a drum track to play drums. Keys and pads therefore cannot play two different tracks at once this way. [Logic Pro can](logic-pro.md#play-drums-on-the-pads-and-another-sound-on-the-keys).
+
+GarageBand does keep the channel of each note, so one instrument that listens to several channels can split them. With Apple's **DLSMusicDevice** (**Smart Controls > Plug-ins**, then **AU Instruments > Apple**) on the selected track, the keys play piano and the pads play drums. Its sounds are basic. If the pads are silent, check that they are in Drum mode and not in DAW mode, which is pad 9.
 
 ### Faders
 
@@ -109,7 +115,9 @@ Moving a fader does not always change the volume at once. It appears to use *pic
 
 ### Which script version
 
-Novation's GarageBand article links version **3.0.0** (signed August 2024). The Focusrite account page offers the newer **5.1.1** (signed July 2026), which adds the 88-key model. No source found says whether 5.1.1 is meant for GarageBand, so 3.0.0 is the safer choice there.
+Novation's GarageBand article links version **3.0.0** (signed August 2024). The Focusrite account page and the [public download page](https://downloads.focusrite.com/novation/launchkey-mk4/launchkey-mk4-49) offer the newer **5.1.1** (signed July 2026). The download page calls it *Logic Script Integration 1.1*, and the only change it lists is support for the 88-key model. No source found says whether 5.1.1 is meant for GarageBand.
+
+Both apps read the same script, so choose one version for both. With a 49, 3.0.0 is the safer choice: it was tested in GarageBand 10.4.15, and it connects to Logic Pro 13.0.1.
 
 Both install to the same folder. To see whether a version is installed, run:
 
@@ -117,9 +125,10 @@ Both install to the same folder. To see whether a version is installed, run:
 ls "/Library/Audio/Midi Device Scripts/Focusrite - Novation/"
 ```
 
-<sub>Source: search summary of Novation support article 23929526371346; package contents and signatures; GarageBand 10.4.15 settings window</sub>
+<sub>Source: search summary of Novation support article 23929526371346; Focusrite download page; package contents and signatures; GarageBand 10.4.15 settings window</sub>
 
 ## Related
 
-- [Logic Pro](../daw/logic-pro.md). Do not assume that GarageBand supports everything on that page.
+- [Set up Logic Pro](logic-pro.md), with a comparison of both apps
+- [Logic Pro controls](../daw/logic-pro.md). Do not assume that GarageBand supports everything on that page.
 - [Troubleshooting](troubleshooting.md)

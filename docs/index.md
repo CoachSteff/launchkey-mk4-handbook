@@ -10,6 +10,8 @@ An unofficial handbook for the Novation Launchkey MK4 49: how to play it, how to
 |---|---|
 | Connect the keyboard and update its firmware | [Connect and update](start/setup.md) |
 | Use it with GarageBand | [GarageBand](start/garageband.md) |
+| Use it with Logic Pro | [Set up Logic Pro](start/logic-pro.md), then [Logic Pro controls](daw/logic-pro.md) |
+| Switch between Logic Pro and GarageBand | [Use it with both](start/logic-pro.md#use-it-with-both-logic-pro-and-garageband) |
 | Know what a button does | [Tour](hardware/overview.md) and [Button shortcuts](hardware/shortcuts.md) |
 | Change a MIDI channel, velocity curve or brightness | [Settings menu](hardware/settings.md) |
 | Split the keys between two sounds | [Parts](play/keyboard.md#parts-split-and-layer) |

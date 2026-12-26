@@ -51,5 +51,6 @@ Both are done in the bootloader:
 ## Next steps
 
 - [GarageBand](garageband.md)
+- [Logic Pro](logic-pro.md)
 - [Tour of the hardware](../hardware/overview.md)
 - [Common DAW controls](../daw/common.md)

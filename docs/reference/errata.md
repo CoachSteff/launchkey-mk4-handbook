@@ -1,6 +1,6 @@
 # Errata
 
-Places where Novation's PDFs contradict themselves or look wrong, and what this handbook uses instead. None of these have been tested on hardware yet.
+Places where Novation's PDFs contradict themselves or look wrong, and what this handbook uses instead. Except where noted, these have not been tested on hardware yet.
 
 ## User Guide, version 3.0
 
@@ -14,6 +14,7 @@ Places where Novation's PDFs contradict themselves or look wrong, and what this 
 | 9, 13 | Press Shift to leave Standby (p. 9) | Press Shift or Settings (p. 13) | Either |
 | 34, 37 | Inversion Down plays the first inversion down (p. 34) | It steps through all the inversions (p. 37) | It steps through them |
 | 43, 47 | Mutate defaults to 0% (p. 43) | Its effect is listed by position, 0 to 127 (p. 47) | 0–127 |
+| 63 | Shift + Play pauses or continues in every DAW | Script 3.0.0 for Logic Pro and GarageBand assigns nothing to it, and a test in GarageBand showed no effect | The User Guide's text, with a note on the [Logic Pro](../daw/logic-pro.md#buttons) and [GarageBand](../start/garageband.md#buttons) pages |
 | 78, 85 | "See Mixer Encoder Mode" | This version has no such section | The short description on p. 55 |
 
 ## Programmer's Reference Guide

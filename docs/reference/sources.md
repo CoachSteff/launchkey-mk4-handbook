@@ -9,6 +9,15 @@ Both are © Focusrite Audio Engineering Limited. Download them from [Novation](h
 
 This handbook explains their content in its own words and with its own diagrams. It leaves out Novation's marketing text, credits and photographs. If something here seems incomplete, check the page cited below each section.
 
+### Other sources
+
+| Source | Used for |
+|---|---|
+| [Apple's Logic Pro User Guide](https://support.apple.com/guide/logicpro/welcome/mac) | [Set up Logic Pro](../start/logic-pro.md) |
+| Novation's Logic script, version 3.0.0 | What each control does in [Logic Pro](../daw/logic-pro.md) |
+| Novation's support articles, through search summaries | Setup of [Logic Pro](../start/logic-pro.md) and [GarageBand](../start/garageband.md) |
+| Tests on a Launchkey MK4 49 | [GarageBand](../start/garageband.md) and [Logic Pro](../daw/logic-pro.md#what-was-tested) |
+
 ## User Guide
 
 | Pages | Topic | Covered in |
@@ -25,7 +34,7 @@ This handbook explains their content in its own words and with its own diagrams.
 | 50–52 | Settings | [Settings menu](../hardware/settings.md) |
 | 53–64 | Common DAW control | [Common controls](../daw/common.md) |
 | 64–77 | Ableton Live | [Ableton Live](../daw/ableton-live.md) |
-| 77–83 | Logic Pro | [Logic Pro](../daw/logic-pro.md) |
+| 77–83 | Logic Pro | [Logic Pro controls](../daw/logic-pro.md) |
 | 84–88 | Cubase | [Cubase and Nuendo](../daw/cubase.md) |
 | 88–91 | FL Studio | [FL Studio](../daw/fl-studio.md) |
 | 91–97 | Bitwig Studio | [Bitwig Studio](../daw/bitwig-studio.md) |

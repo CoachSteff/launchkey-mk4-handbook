@@ -15,14 +15,16 @@
 | The arp ignores encoder 1 | It is following incoming MIDI clock | Stop the clock at its source, or set the tempo there |
 | The arp ignores half the keyboard | Only one part feeds the arp | Change **Arp Note Source** in [Settings](../hardware/settings.md) |
 | Plugin, Mixer, Sends or Transport pads stay unlit | No supported DAW is connected | Open and set up your DAW. See [Common controls](../daw/common.md) |
+| Keys play in Logic Pro, but knobs, faders and pads do nothing there | Logic Pro uses the MIDI ports instead of the DAW ports | [Check the ports](logic-pro.md#check-the-ports) |
+| It stops controlling one app after you quit another | Both apps were open, and the one you quit ended DAW mode | Quit and reopen the app you are using. See [Use it with both](logic-pro.md#use-it-with-both-logic-pro-and-garageband) |
 | A value jumps when you touch a fader | Fader Pickup Type is *Jump* | Set it to *Pickup* in [Settings](../hardware/settings.md) |
-| A fader does nothing at first | Fader Pickup Type is *Pickup* | Move the fader through the parameter's current value |
+| A fader does nothing at first | Fader Pickup Type is *Pickup*, or Logic Pro's own **Pickup mode** is on | Move the fader through the parameter's current value |
 | The screen says "No Control" | Nothing is assigned to that fader button | Assign it in Components |
 | The screen says "No Markers" | The project has no markers | Add markers in your DAW |
 | A USB drive appears each time you connect | Easy Start is on | [Turn it off in the bootloader](setup.md#check-the-firmware-version-or-turn-off-the-usb-drive) |
 | It misbehaves after a static shock | Electrostatic discharge | Unplug the USB cable and plug it back in |
 
-<sub>Compiled from UG p. 6, 13, 15, 17, 27–30, 41–44, 51, 57, 104; PRG p. 4</sub>
+<sub>Compiled from UG p. 6, 13, 15, 17, 27–30, 41–44, 51, 57, 104; PRG p. 4; hardware tests</sub>
 
 ## Get help from Novation
 

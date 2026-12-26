@@ -1,17 +1,93 @@
 # Logic Pro
 
-This page covers what differs from the [common controls](common.md).
+This page lists what the Launchkey controls in Logic Pro. To connect it first, see [Set up Logic Pro](../start/logic-pro.md).
+
+## Control chart
 
 > [!NOTE]
-> The User Guide does not explain how to set up Logic Pro. Novation provides a separate installer, *Launchkey MK4 Logic Controller Scripts*. See [GarageBand](../start/garageband.md#deeper-control-with-novations-script) for what is known about it.
+> This chart comes from the User Guide and from Novation's script, version 3.0.0. Part of it was tried on a Launchkey MK4 49 with Logic Pro 13.0.1. See [what was tested](#what-was-tested).
+
+The **encoders** are the eight round knobs above the pads.
+
+### Encoders (knobs)
+
+Hold **Shift** and press a pad in the top row to choose the mode. **Encoder ▲ / ▼** change page.
+
+| Mode | Page | Encoders 1–8 |
+|---|---|---|
+| **Plugin** (Shift + pad 1) | 1 | Smart Controls 1–8 of the selected track |
+| | 2 | Smart Controls 9–16 |
+| **Mixer** (Shift + pad 2) | 1 | Volume of the eight tracks in the bank |
+| | 2 | Pan of those tracks |
+| | 3 | [EQ of the selected track](#mixer-mode-eq) |
+| **Sends** (Shift + pad 3) | 1–12 | Page 1 sets the first send of each track in the bank, page 2 the second, and so on |
+| **Transport** (Shift + pad 4) | 1 | Playhead, zoom, cycle start, cycle end, marker, –, –, tempo. See [Transport encoder mode](common.md#transport-encoder-mode) |
+
+### Pads
+
+Hold **Shift** and press **pad 9** for DAW mode. **Function** switches between Mixer and Live Loops.
+
+| Page | Top row (pads 1–8) | Bottom row (pads 9–16) |
+|---|---|---|
+| Mixer 1 | Select track | Arm track for recording |
+| Mixer 2 (**Pad ▼**) | Solo track | Mute track |
+| Live Loops (**Function**) | Play, stop or record a loop of the selected track | Start a scene |
+
+### Faders
+
+| Control | In Logic Pro |
+|---|---|
+| Faders 1–8 | Volume of the eight tracks in the bank |
+| Fader 9 | Master volume |
+| Fader buttons 1–8 | Arm the track. After pressing **Arm/Select**, select it instead |
+| Fader button 9 (**Arm/Select**) | Switches the other eight between arming and selecting |
+
+A fader may do nothing until it passes the track's current volume. That is Logic's **Pickup mode**, which was on in our test. It is under **Logic Pro > Settings > Control Surfaces > General**.
+
+### Buttons
+
+| Button | In Logic Pro |
+|---|---|
+| **Play** | Starts playback, or stops it when it is running |
+| **Stop** | Stops |
+| **Record** | Records on the armed tracks |
+| **Loop** | Turns Cycle mode on or off |
+| **Metronome** | Turns the click on or off |
+| **Track > / < Track** | Next or previous track. With **Shift**, the next or previous eight |
+| **Quantise** | Quantises the selected regions, cells or notes |
+| **Undo** | Undo. **Shift + Undo** is redo |
+| **Capture MIDI** | Turns what you just played into a region, even if you were not recording. Logic calls this [Flashback Capture](https://support.apple.com/guide/logicpro/capture-your-most-recent-midi-performance-lgcpdc0bf889/mac) |
+| **Shift + Play** | Nothing is assigned to it in script 3.0.0, although [the User Guide](common.md#transport-buttons) says it pauses |
+
+<sub>Source: UG p. 53–64, 77–83; Novation script 3.0.0; Logic Pro 13.0.1 settings window</sub>
+
+### What was tested
+
+These controls did what the chart says:
+
+| Part | Tried |
+|---|---|
+| Encoders, Plugin mode | Encoder 1 on both pages |
+| Encoders, Mixer mode | Encoder 3 on the Volume and Pan pages |
+| Encoders, Transport mode | Encoder 8: one BPM per click |
+| Pads, DAW mode | Pad 9 on the second page: mute |
+| Pads, Drum mode | Play a drum track [while the keys play another track](../start/logic-pro.md#play-drums-on-the-pads-and-another-sound-on-the-keys) |
+| Faders | Fader 1 |
+| Buttons | **Play** (start and stop), **Loop**, **Metronome**, **< Track**, **Capture MIDI** |
+
+Everything else in the chart is untested, including Sends, EQ, Live Loops, solo, select, arm, the fader buttons, **Stop**, **Record**, **Quantise** and **Undo**.
+
+<sub>Source: hardware test, 26 December 2026</sub>
 
 ## Encoder modes
 
 ### Plugin mode
 
-The encoders control the Smart Controls of the selected plugin or instrument. If there are more than eight, use **Encoder ▲ / ▼** to change page. To see the Smart Controls in Logic, press **B** on your Mac's keyboard.
+The encoders control the Smart Controls of the selected plugin or instrument. If there are more than eight, use **Encoder ▲ / ▼** to change page. Script 3.0.0 has two pages, so it reaches the first sixteen. To see the Smart Controls in Logic, press **B** on your Mac's keyboard.
 
-<sub>Source: UG p. 77</sub>
+The Smart Controls can be spread over several tabs, so an encoder may turn a knob on a tab you are not looking at. The Launchkey's screen shows the name. With the sound Pressure Drop Bass, encoder 1 changed **Delay** on the Transform tab, and on page 2 **Pitch Decay** on the Controls tab.
+
+<sub>Source: UG p. 77; Novation script 3.0.0; hardware test, 26 December 2026</sub>
 
 ### Mixer mode: EQ
 

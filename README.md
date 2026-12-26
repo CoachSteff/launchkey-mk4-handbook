@@ -5,6 +5,7 @@ An unofficial, searchable handbook for the Novation Launchkey MK4 49. It covers 
 **[Read it as a website with instant search](https://coachsteff.github.io/launchkey-mk4-handbook/)**, [start reading here](docs/index.md), or jump to:
 
 - [Connect and update](docs/start/setup.md)
+- [Set up GarageBand](docs/start/garageband.md) and [Logic Pro](docs/start/logic-pro.md)
 - [Button shortcuts](docs/hardware/shortcuts.md)
 - [Arpeggiator](docs/play/arpeggiator.md), [scales](docs/play/scales.md) and [chords](docs/play/chords.md)
 - [Common DAW controls](docs/daw/common.md)
