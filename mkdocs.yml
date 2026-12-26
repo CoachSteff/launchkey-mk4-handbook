@@ -1,0 +1,84 @@
+site_name: Launchkey MK4 49 Handbook
+site_description: Unofficial, searchable handbook for the Novation Launchkey MK4 49, covering playing, DAW control and MIDI programming.
+docs_dir: docs
+
+theme:
+  name: material
+  font: false
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search
+
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.quotes:
+      callouts: true
+  - pymdownx.superfences
+  - admonition
+
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  anchors: warn
+
+nav:
+  - Home: index.md
+  - Get started:
+      - Connect and update: start/setup.md
+      - GarageBand: start/garageband.md
+      - Troubleshooting: start/troubleshooting.md
+  - Hardware:
+      - Tour: hardware/overview.md
+      - Button shortcuts: hardware/shortcuts.md
+      - Settings menu: hardware/settings.md
+      - Specifications: hardware/specifications.md
+  - Play:
+      - Keyboard, octaves and parts: play/keyboard.md
+      - Encoder, pad and fader modes: play/control-modes.md
+      - Scale mode: play/scales.md
+      - Chord modes: play/chords.md
+      - Arpeggiator: play/arpeggiator.md
+  - DAW control:
+      - Common controls: daw/common.md
+      - Ableton Live: daw/ableton-live.md
+      - Logic Pro: daw/logic-pro.md
+      - Cubase and Nuendo: daw/cubase.md
+      - FL Studio: daw/fl-studio.md
+      - Bitwig Studio: daw/bitwig-studio.md
+      - Other DAWs (HUI): daw/hui.md
+  - MIDI programming:
+      - Ports, SysEx and standalone mode: midi/overview.md
+      - DAW mode: midi/daw-mode.md
+      - LED colours: midi/leds.md
+      - Screen: midi/screen.md
+      - Feature controls: midi/feature-controls.md
+  - Reference:
+      - Glossary: reference/glossary.md
+      - Errata: reference/errata.md
+      - Sources and page map: reference/sources.md

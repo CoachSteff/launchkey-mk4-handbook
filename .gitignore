@@ -1,0 +1,10 @@
+# Novation's copyrighted PDFs and text extracted from them: keep local, never publish
+*.pdf
+sources/
+
+# Build output and tooling
+site/
+.venv/
+.cache/
+.DS_Store
+.claude/
