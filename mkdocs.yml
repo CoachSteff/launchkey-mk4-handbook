@@ -1,5 +1,6 @@
 site_name: Launchkey MK4 49 Handbook
 site_description: Unofficial, searchable handbook for the Novation Launchkey MK4 49, covering playing, DAW control and MIDI programming.
+site_url: https://coachsteff.github.io/launchkey-mk4-handbook/
 docs_dir: docs
 
 copyright: >-

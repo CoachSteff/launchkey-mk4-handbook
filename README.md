@@ -2,7 +2,7 @@
 
 An unofficial, searchable handbook for the Novation Launchkey MK4 49. It covers playing, DAW control and MIDI programming, and cites the page of Novation's PDFs behind each section.
 
-**[Start reading](docs/index.md)**, or jump to:
+**[Read it as a website with instant search](https://coachsteff.github.io/launchkey-mk4-handbook/)**, [start reading here](docs/index.md), or jump to:
 
 - [Connect and update](docs/start/setup.md)
 - [Button shortcuts](docs/hardware/shortcuts.md)
